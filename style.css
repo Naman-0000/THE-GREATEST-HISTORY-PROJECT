@@ -640,3 +640,19 @@ footer {
         height: 300px;
     }
 }
+
+
+.objective-points {
+    margin-top: 30px;
+    display: grid;
+    gap: 18px;
+    max-width: 850px;
+}
+
+.objective-points p {
+    margin: 0;
+    padding: 18px 22px;
+    border-left: 2px solid var(--muted);
+    background: rgba(121, 88, 61, 0.07);
+    line-height: 1.8;
+}
