@@ -656,3 +656,65 @@ footer {
     background: rgba(121, 88, 61, 0.07);
     line-height: 1.8;
 }
+
+
+/* PITCH TO BUSINESSES */
+
+.business-pitch-section {
+    padding: 90px 8%;
+    background: var(--paper);
+}
+
+.business-pitch-section > h2 {
+    font-size: clamp(38px, 5vw, 64px);
+    margin: 20px 0 50px;
+    max-width: 750px;
+}
+
+.business-pitch-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.business-pitch-card {
+    padding: 28px;
+    border: 1px solid #c9b99f;
+    background: rgba(255, 255, 255, 0.28);
+    min-height: 210px;
+}
+
+.business-pitch-card h3 {
+    display: inline-block;
+    padding: 9px 15px;
+    margin: 0 0 22px;
+    background: #d9854f;
+    color: #fff;
+    font-size: 15px;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.business-pitch-card p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--ink);
+}
+
+@media (max-width: 850px) {
+    .business-pitch-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .business-pitch-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .business-pitch-section {
+        padding: 65px 7%;
+    }
+}
+
